@@ -1,0 +1,30 @@
+# Proposed workflow. It has not run on GitHub yet.
+name: Windows tests
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: windows-latest
+    strategy:
+      matrix:
+        python-version: ['3.11', '3.12', '3.13']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+          architecture: x64
+      - name: Synthetic tests
+        shell: pwsh
+        run: |
+          $env:PYTHONPATH = "src"
+          python -B -m unittest discover -s tests -v
+      - name: Offline package build and installation
+        shell: pwsh
+        run: |
+          python -m venv .venv
+          .\.venv\Scripts\python.exe -m pip --isolated install --no-index --no-build-isolation --no-deps --no-cache-dir .
+          .\.venv\Scripts\python.exe -I -B -m jarvis_resource_guard --version
