@@ -1,0 +1,17 @@
+[build-system]
+requires = []
+build-backend = "build_backend"
+backend-path = ["."]
+
+[project]
+name = "jarvis-resource-guard"
+version = "0.1.0"
+description = "Offline resource admission and observation for Windows x64"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE", "THIRD_PARTY_NOTICES.md"]
+dependencies = []
+
+[project.scripts]
+jarvis-resource-guard = "jarvis_resource_guard.cli:main"

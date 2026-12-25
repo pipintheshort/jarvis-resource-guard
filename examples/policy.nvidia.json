@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "policy_id": "example-gpu-policy",
+  "gpu_mode": "nvidia",
+  "gpu_index": null,
+  "max_age_s": 10,
+  "start": {
+    "ram_available_min_bytes": 1073741824,
+    "commit_headroom_min_bytes": 1073741824,
+    "disk_free_min_bytes": {
+      "X": 2147483648
+    },
+    "vram_free_min_bytes": 1073741824,
+    "temperature_max_exclusive_c": 75
+  },
+  "floor": {
+    "ram_available_min_bytes": 536870912,
+    "commit_headroom_min_bytes": 536870912,
+    "disk_free_min_bytes": {
+      "X": 1073741824
+    },
+    "vram_free_min_bytes": 536870912,
+    "temperature_max_exclusive_c": 80
+  }
+}
