@@ -15,7 +15,7 @@ import zipfile
 
 ROOT = Path(__file__).resolve().parent
 DIST = "jarvis_resource_guard"
-VERSION = "0.1.0"
+VERSION = "0.1.1"
 STEM = DIST + "-" + VERSION
 INFO = STEM + ".dist-info"
 EPOCH = (1980, 1, 1, 0, 0, 0)
@@ -30,7 +30,7 @@ ROOT_FILES = (
     ".github/workflows/ci.yml", "examples/policy.cpu-only.json", "examples/policy.nvidia.json",
     "docs/architecture.md", "docs/metrics.md", "docs/limitations.md", "docs/reproducibility.md",
     "tests/test_policy.py", "tests/test_validation.py", "tests/test_windows_layout.py",
-    "tests/test_nvidia_parser.py", "tests/test_monitor.py", "tests/test_cli.py", "tests/test_privacy.py",
+    "tests/test_nvidia_parser.py", "tests/test_monitor.py", "tests/test_cli.py", "tests/test_privacy.py", "tests/test_oss04.py",
 )
 
 def project():

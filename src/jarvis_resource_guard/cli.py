@@ -143,6 +143,9 @@ def main(argv=None, *, backend_factory=WindowsBackend, policy_reader=_read_polic
             try:
                 snap = backend_factory().capture(labels, not args.cpu_only)
                 snap.validate()
+                if ({disk.label for disk in snap.disks} != set(labels) or
+                        snap.gpu_requested != (not args.cpu_only)):
+                    raise ValidationError("provider request mismatch")
             except ValidationError as exc:
                 raise RuntimeError('invalid provider result') from exc
             if args.json:

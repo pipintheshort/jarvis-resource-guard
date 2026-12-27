@@ -5,7 +5,7 @@ backend-path = ["."]
 
 [project]
 name = "jarvis-resource-guard"
-version = "0.1.0"
+version = "0.1.1"
 description = "Offline resource admission and observation for Windows x64"
 readme = "README.md"
 requires-python = ">=3.11"

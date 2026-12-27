@@ -33,5 +33,5 @@ to verify output. Negative tests should modify synthetic data or policy
 thresholds in isolated tests, not exhaust host RAM/VRAM or heat the GPU.
 
 No binary artifacts, telemetry logs or real host configuration belong in
-a public source archive. GitHub Actions is intentionally a proposed workflow;
+a public source archive. GitHub Actions passed for v0.1.0; the candidate workflow is not yet run;
 hardware NVIDIA telemetry is tested separately, not assumed in generic CI.

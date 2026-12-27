@@ -1,10 +1,10 @@
 # Third-party notices
 
 Application code is a new implementation of the public interfaces described
-below; no third-party library source or binary is bundled. The proposed MIT
+below; no third-party library source or binary is bundled. The MIT
 license covers only the independently implemented application and does not
 grant rights to third-party programs. Final provenance/rights review is
-required before publication.
+required before publishing the next version.
 
 - Python standard library and interpreter: Python Software Foundation
   license and associated licenses, see

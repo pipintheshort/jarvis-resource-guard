@@ -5,7 +5,7 @@ memory-intensive workloads on Windows x64. It makes the distinction between
 **START** eligibility and **FLOOR** runtime limits explicit. No model, agent,
 network API or workload manager is needed.
 
-**v0.1.0 release candidate.** Demonstrated on Windows 10 x64, CPython 3.11.8,
+**v0.1.1 candidate (not yet published).** Version 0.1.0 was published as a preview on 2026-12-25. Hardware validation below refers to v0.1.0. Demonstrated on Windows 10 x64, CPython 3.11.8,
 with the installed NVIDIA command-line telemetry utility. CPU-only mode was
 exercised on the same computer (not on separate GPU-less hardware).
 Windows 11, other Python versions, non-NVIDIA adapters and different GPU or
@@ -120,9 +120,8 @@ python -B -m unittest discover -s tests -v
 
 These tests use synthetic fixtures for edge cases and an optional separate
 live smoke test is described in the reproducibility document. CI configuration
-is supplied for future repository use; no remote CI run is claimed.
+for v0.1.0 passed Windows jobs on Python 3.11, 3.12 and 3.13. The updated candidate workflow has not run remotely.
 
-MIT license draft for the independently implemented source: see
-[LICENSE](LICENSE). Public release and final copyright-holder confirmation
-are separate from local package preparation. No third-party binary is licensed
+MIT license for the application source: see
+[LICENSE](LICENSE). Copyright-holder confirmation and provenance review remain owner responsibilities. No third-party binary is licensed
 or redistributed by this repository. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
