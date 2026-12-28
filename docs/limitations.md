@@ -1,6 +1,6 @@
 # Limitations
 
-The tested platform is Windows 10 x64 with CPython 3.11.8 and one installed
+The v0.1.0 hardware-tested platform is Windows 10 x64 with CPython 3.11.8 and one installed
 NVIDIA GPU/driver. CPU-only policy behavior was tested on the same machine;
 a physically GPU-less system, Windows 11, additional devices and other
 Python versions are not independently verified. No Linux/macOS backend
@@ -22,6 +22,5 @@ or forced termination of workloads. NVIDIA query timeout/overflow cleanup
 applies only to the child process started for measurement. The trusted
 helper is not sandboxed against an already compromised OS or driver.
 
-Source, wheel and sdist may contain a clean license draft; final publication
-rights and any third-party compatibility require independent review.
+Source, wheel and sdist contain the MIT license; rights and third-party compatibility remain subject to owner confirmation.
 Local testing is not independent audit or a guarantee on other platforms.

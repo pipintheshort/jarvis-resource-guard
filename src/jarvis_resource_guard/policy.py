@@ -213,7 +213,7 @@ def evaluate(snapshot: Snapshot, policy: Policy, phase: Phase, *, now_utc=None, 
     compare("commit_headroom_bytes", commit, limit.commit_headroom_min_bytes)
     disks = {item.label: item for item in snapshot.disks}
     for label, threshold in limit.disk_free_min_bytes:
-        disk = disks.get(label)
+        disk = disks.get(label) if "disk_unavailable" not in snapshot.errors else None
         observed = disk.free_bytes if disk is not None and disk.total_bytes is not None else None
         compare("disk." + label + ".free_bytes", observed, threshold)
     if policy.gpu_mode == "nvidia":
